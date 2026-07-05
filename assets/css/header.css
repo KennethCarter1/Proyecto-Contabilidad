@@ -43,10 +43,6 @@
     line-height: 1;
 }
 
-.dark-mode {
-    background: #1a1a2e;
-}
-
 .dark-mode .page-header {
     background: #16213e;
     border-color: #0f3460;
@@ -58,4 +54,7 @@
     color: #e0e0e0;
 }
 
-
+.dark-mode .header-info .bullet,
+.dark-mode .header-info .pipe {
+    color: #0f3460;
+}

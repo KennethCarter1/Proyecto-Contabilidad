@@ -13,6 +13,10 @@ body {
     margin: 0;
 }
 
+.dark-mode {
+    background: #1a1a2e;
+}
+
 .sidebar {
     width: 280px;
     background: #051D3E;
@@ -69,6 +73,18 @@ body {
     background: #0d1b2a;
 }
 
+.dark-mode .sidebar nav ul li a {
+    color: #ccc;
+}
+
+.dark-mode .sidebar nav ul li a:hover {
+    background: #1a2a4a;
+}
+
 .dark-mode .contenido {
     background: #1a1a2e;
+}
+
+.dark-mode .sidebar-header img {
+    opacity: 0.8;
 }

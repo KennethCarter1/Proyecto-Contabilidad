@@ -1,0 +1,61 @@
+@import url('https://fonts.googleapis.com/css2?family=Lora:wght@400;600;700&display=swap');
+
+.page-header {
+    width: 100%;
+    margin-top: -20px;
+    background: #fff;
+    border: 1px solid #e5e7eb;
+    border-left: none;
+    border-right: none;
+    border-radius: 0 8px 8px 0;
+    padding: 20px 30px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.page-header h1 {
+    font-size: 32px;
+    color: #333;
+}
+
+.header-info {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 15px;
+    color: #666;
+}
+
+.header-info .bullet,
+.header-info .pipe {
+    color: #ccc;
+}
+
+.modo-btn {
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 18px;
+    color: #041839;
+    padding: 0;
+    line-height: 1;
+}
+
+.dark-mode {
+    background: #1a1a2e;
+}
+
+.dark-mode .page-header {
+    background: #16213e;
+    border-color: #0f3460;
+}
+
+.dark-mode .page-header h1,
+.dark-mode .header-info,
+.dark-mode .modo-btn {
+    color: #e0e0e0;
+}
+
+

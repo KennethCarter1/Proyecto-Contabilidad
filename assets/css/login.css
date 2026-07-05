@@ -1,0 +1,290 @@
+@import url('https://fonts.googleapis.com/css2?family=Lora:wght@400;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #f0f2f5;
+    font-family: 'Lora', serif;
+}
+
+.login-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+
+.login-card {
+    display: flex;
+    flex-direction: column;
+    background: #fff;
+    border-radius: 15px;
+    overflow: hidden;
+    max-width: 850px;
+    width: 100%;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+}
+
+.top-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 25px 0;
+}
+
+.top-bar-left {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.top-bar-left span {
+    font-size: 14px;
+    font-weight: 600;
+    color: #333;
+}
+
+.top-bar-right {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 13px;
+    color: #666;
+}
+
+.top-bar-right .bullet,
+.top-bar-right .pipe {
+    color: #ccc;
+}
+
+.modo-btn {
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    color: #041839;
+    padding: 0;
+    line-height: 1;
+}
+
+.circulo-verde {
+    width: 14px;
+    height: 14px;
+    background: radial-gradient(circle at 30% 30%, #8aff9a, #28a745);
+    border-radius: 50%;
+    box-shadow: 0 0 12px rgba(40, 167, 69, 0.8), 0 0 24px rgba(40, 167, 69, 0.4);
+}
+
+.login-body {
+    display: flex;
+}
+
+.login-left {
+    flex: 1;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.login-left img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.login-right {
+    flex: 1;
+    padding: 50px 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.login-right h1 {
+    font-size: 42px;
+    color: #333;
+    margin-bottom: 5px;
+}
+
+.linea {
+    width: 50px;
+    height: 4px;
+    background: #041839;
+    margin-bottom: 15px;
+    border-radius: 2px;
+}
+
+.login-right p {
+    color: #666;
+    margin-bottom: 25px;
+    font-size: 14px;
+}
+
+.login-right label {
+    font-size: 14px;
+    color: #333;
+    margin-bottom: 5px;
+    display: block;
+}
+
+.input-group {
+    display: flex;
+    align-items: center;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    margin-bottom: 15px;
+    padding: 0 10px;
+}
+
+.input-group i {
+    color: #999;
+    font-size: 14px;
+}
+
+.input-group input {
+    flex: 1;
+    border: none;
+    margin-bottom: 0;
+    padding: 10px;
+    outline: none;
+}
+
+.input-group .toggle-pass {
+    cursor: pointer;
+    color: #999;
+}
+
+.input-group .toggle-pass:hover {
+    color: #333;
+}
+
+.login-right button {
+    width: 100%;
+    padding: 12px;
+    background: #041839;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-bottom: 20px;
+}
+
+.login-right button:hover {
+    background: #0a2a5e;
+}
+
+.divider {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.divider span:first-child,
+.divider span:last-child {
+    flex: 1;
+    height: 1px;
+    background: #ccc;
+}
+
+.divider i {
+    color: #999;
+    font-size: 14px;
+}
+
+.autorizado {
+    text-align: center;
+    color: #999 !important;
+    font-size: 12px !important;
+    margin-bottom: 0 !important;
+}
+
+.dark-mode {
+    background: #1a1a2e;
+}
+
+.dark-mode .login-card {
+    background: #16213e;
+}
+
+.dark-mode .top-bar {
+    border-bottom-color: #0f3460;
+}
+
+.dark-mode .top-bar-right .bullet,
+.dark-mode .top-bar-right .pipe {
+    color: #0f3460;
+}
+
+.dark-mode .top-bar-left span,
+.dark-mode .login-right h1,
+.dark-mode .login-right label {
+    color: #e0e0e0;
+}
+
+.dark-mode .linea {
+    background: #0f3460;
+}
+
+.dark-mode .top-bar-right,
+.dark-mode .login-right p,
+.dark-mode .modo-btn,
+.dark-mode .divider i,
+.dark-mode .autorizado {
+    color: #bbb;
+}
+
+.dark-mode .divider span:first-child,
+.dark-mode .divider span:last-child {
+    background: #0f3460;
+}
+
+.dark-mode .login-right button {
+    background: #0f3460;
+}
+
+.dark-mode .login-right button:hover {
+    background: #1a3a6b;
+}
+
+.dark-mode .input-group {
+    background: #16213e;
+    border-color: #0f3460;
+}
+
+.dark-mode .input-group i {
+    color: #8899aa;
+    min-width: 16px;
+    text-align: center;
+}
+
+.dark-mode .input-group input {
+    background: transparent;
+    color: #e0e0e0;
+}
+
+.dark-mode .input-group input:-webkit-autofill {
+    -webkit-box-shadow: 0 0 0 30px #16213e inset;
+    -webkit-text-fill-color: #e0e0e0;
+}
+
+.dark-mode .input-group input::placeholder {
+    color: #667788;
+}
+
+.dark-mode .input-group .toggle-pass {
+    color: #8899aa;
+    min-width: 16px;
+    text-align: center;
+}
